@@ -2,13 +2,15 @@
 
 Dream Dashboard membantu kamu mengatur tugas, catatan, kebiasaan, dan keuangan di satu tempat.
 
-**Status rilis** — Installer Windows x64 pertama untuk publik sedang disiapkan.
+Nice Dream Production menyediakan Dream Dashboard secara gratis untuk penggunaan pribadi dan bisnis. Kode sumber aplikasi tetap privat.
+
+[Catatan v2.0.0](v2.0.0.md) · [Lisensi dan privasi](EULA.txt)
 
 [Lihat daftar rilis resmi](https://github.com/azzambayanhaq/dream-dashboard-releases/releases)
 
 ## Mengunduh dan memeriksa installer
 
-Setelah rilis tersedia, buka versi stabil yang kamu inginkan dan cari bagian **Assets**. Unduh installer `Dream-Dashboard-X.Y.Z-x64-setup.exe` dan `SHA256SUMS.txt` dari versi yang sama. Arsip otomatis *Source code* hanya berisi dokumentasi repository ini.
+Buka versi stabil yang kamu inginkan dan cari bagian **Assets**. Unduh installer `Dream-Dashboard-X.Y.Z-x64-setup.exe` dan `SHA256SUMS.txt` dari versi yang sama. Arsip otomatis *Source code* hanya berisi dokumentasi repository ini.
 
 Buka PowerShell di folder unduhan. Ganti X.Y.Z dengan nomor versi yang kamu unduh.
 

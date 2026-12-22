@@ -1,0 +1,29 @@
+DREAM DASHBOARD 2.0.0
+Perjanjian Lisensi Pengguna Akhir dan Pemberitahuan Privasi
+Penerbit: Nice Dream Production
+
+1. Penggunaan aplikasi
+Nice Dream Production memberikan izin gratis kepada individu dan organisasi untuk memasang dan menggunakan Dream Dashboard versi ini, baik untuk kegiatan pribadi maupun bisnis. Izin ini mencakup pemasangan pada perangkat yang Anda miliki atau kelola.
+
+2. Kode sumber dan konten
+Kode sumber milik Nice Dream Production tetap privat. Izin penggunaan aplikasi tidak mencakup pemberian akses atau lisensi atas kode sumber tersebut. Komponen pihak ketiga mengikuti lisensi masing-masing. Data dan konten yang Anda masukkan tetap milik Anda atau pemegang hak masing-masing.
+
+3. Pilihan pengguna
+Jika setuju, lanjutkan pemasangan. Jika tidak, batalkan pemasangan. Anda dapat berhenti menggunakan aplikasi kapan saja. Simpan cadangan sebelum memperbarui, menghapus aplikasi, atau menginstal ulang Windows.
+
+PEMBERITAHUAN PRIVASI UNTUK EDISI DESKTOP LOKAL
+
+Aplikasi berjalan tanpa akun. Nama panggilan, tugas, catatan, transaksi, kebiasaan, target dan riwayat aktivitas disimpan pada PC untuk menampilkan dashboard dan laporan. Edisi lokal ini tidak menyinkronkan isi dashboard ke server Nice Dream Production atau Supabase.
+
+Database SQLite, cadangan, lampiran, laporan dan preferensi berada di folder data yang dipilih. Windows dan WebView2 juga menyimpan pengaturan lokal pada profil pengguna. File ekspor yang Anda salin atau bagikan berada di bawah kendali Anda. Folder pada drive bersama dapat dibaca pengguna lain sesuai izin Windows.
+
+PIN bersifat opsional. PIN melindungi isi database utama setelah diaktifkan. Lampiran, preferensi, laporan serta cadangan lama yang dibuat sebelum PIN aktif dapat tetap terbaca. Notifikasi yang diaktifkan dapat muncul di layar Windows.
+
+Gunakan Pengaturan untuk membuka folder data, mengekspor atau memulihkan data. Untuk menghapus seluruh salinan lokal, tutup aplikasi melalui tray dan periksa juga folder cadangan, lampiran, laporan dan lokasi ekspor. Menghapus aplikasi saja belum tentu menghapus semua salinan.
+
+GitHub melayani unduhan installer. Instalasi komponen Windows seperti WebView2 dapat memerlukan koneksi ke Microsoft. Penggunaan layanan tersebut mengikuti kebijakan masing-masing penyedia.
+
+KONTAK PRIVASI
+Nice Dream Production
+instanteen117@gmail.com
+Jangan sertakan PIN, kata sandi, database, atau cadangan pribadi dalam email.
