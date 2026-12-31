@@ -4,7 +4,7 @@ Dream Dashboard membantu kamu mengatur tugas, catatan, kebiasaan, dan keuangan d
 
 Nice Dream Production menyediakan Dream Dashboard secara gratis untuk penggunaan pribadi dan bisnis. Kode sumber aplikasi tetap privat.
 
-[Catatan v2.0.0](v2.0.0.md) · [Lisensi dan privasi](EULA.txt)
+[Catatan v2.1.0](v2.1.0.md) · [Catatan v2.0.0](v2.0.0.md) · [Lisensi dan privasi](EULA.txt)
 
 [Lihat daftar rilis resmi](https://github.com/azzambayanhaq/dream-dashboard-releases/releases)
 

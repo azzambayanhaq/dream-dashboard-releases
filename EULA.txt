@@ -1,4 +1,4 @@
-DREAM DASHBOARD 2.0.0
+DREAM DASHBOARD 2.1.0
 Perjanjian Lisensi Pengguna Akhir dan Pemberitahuan Privasi
 Penerbit: Nice Dream Production
 
@@ -11,9 +11,13 @@ Kode sumber milik Nice Dream Production tetap privat. Izin penggunaan aplikasi t
 3. Pilihan pengguna
 Jika setuju, lanjutkan pemasangan. Jika tidak, batalkan pemasangan. Anda dapat berhenti menggunakan aplikasi kapan saja. Simpan cadangan sebelum memperbarui, menghapus aplikasi, atau menginstal ulang Windows.
 
-PEMBERITAHUAN PRIVASI UNTUK EDISI DESKTOP LOKAL
+PEMBERITAHUAN PRIVASI UNTUK DESKTOP DAN WEB APP
 
-Aplikasi berjalan tanpa akun. Nama panggilan, tugas, catatan, transaksi, kebiasaan, target dan riwayat aktivitas disimpan pada PC untuk menampilkan dashboard dan laporan. Edisi lokal ini tidak menyinkronkan isi dashboard ke server Nice Dream Production atau Supabase.
+Aplikasi berjalan tanpa akun. Nama panggilan, tugas, catatan, transaksi, kebiasaan, target dan riwayat aktivitas disimpan pada PC untuk menampilkan dashboard dan laporan. Dalam mode lokal, aplikasi tidak mengirim isi dashboard ke Supabase.
+
+Web App dan sinkronisasi desktop opsional menggunakan Supabase. Saat masuk, Supabase memproses data autentikasi seperti alamat email dan sesi. Google juga memproses login jika Anda memilihnya di Web App. Profil cloud disimpan dalam bentuk terenkripsi. Kunci enkripsi per akun dikelola server melalui Supabase Vault. Pengguna dengan sesi akun aktif dan administrator yang memiliki hak akses ke kunci dapat membuka data. Profil lama memerlukan frasa sandi sebelumnya satu kali untuk migrasi. Salinan terenkripsi sebelum migrasi disimpan sebagai cadangan sampai akun dihapus. PIN desktop tetap lokal.
+
+Web App menyimpan perubahan ke cloud. Pada desktop yang mendukung sinkronisasi, proses perbandingan membaca versi cloud. Transfer hanya dilakukan setelah konfirmasi dan mengganti seluruh data tujuan, termasuk catatan, keuangan dan lampiran dalam dashboard. Preferensi tampilan dan PIN desktop tetap lokal. Menghapus aplikasi atau data lokal tidak menghapus profil cloud. Hubungi penerbit untuk permintaan penghapusan akun atau data cloud.
 
 Database SQLite, cadangan, lampiran, laporan dan preferensi berada di folder data yang dipilih. Windows dan WebView2 juga menyimpan pengaturan lokal pada profil pengguna. File ekspor yang Anda salin atau bagikan berada di bawah kendali Anda. Folder pada drive bersama dapat dibaca pengguna lain sesuai izin Windows.
 
