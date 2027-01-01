@@ -1,4 +1,4 @@
-DREAM DASHBOARD 2.1.0
+DREAM DASHBOARD 2.2.0
 Perjanjian Lisensi Pengguna Akhir dan Pemberitahuan Privasi
 Penerbit: Nice Dream Production
 
@@ -25,7 +25,7 @@ PIN bersifat opsional. PIN melindungi isi database utama setelah diaktifkan. Lam
 
 Gunakan Pengaturan untuk membuka folder data, mengekspor atau memulihkan data. Untuk menghapus seluruh salinan lokal, tutup aplikasi melalui tray dan periksa juga folder cadangan, lampiran, laporan dan lokasi ekspor. Menghapus aplikasi saja belum tentu menghapus semua salinan.
 
-GitHub melayani unduhan installer. Instalasi komponen Windows seperti WebView2 dapat memerlukan koneksi ke Microsoft. Penggunaan layanan tersebut mengikuti kebijakan masing-masing penyedia.
+Jika pemeriksaan otomatis aktif, aplikasi menghubungi GitHub untuk membaca informasi rilis. Unduhan dan instalasi memerlukan konfirmasi. GitHub melayani unduhan installer. Instalasi komponen Windows seperti WebView2 dapat memerlukan koneksi ke Microsoft. Penggunaan layanan tersebut mengikuti kebijakan masing-masing penyedia.
 
 KONTAK PRIVASI
 Nice Dream Production
